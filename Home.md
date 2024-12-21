@@ -1,1 +1,1 @@
-Welcome to the snn-brx-child-theme wiki!
+# SNN BRX - Bricks Builder Advanced Child Theme Wiki
