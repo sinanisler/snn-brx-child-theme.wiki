@@ -1,1 +1,0 @@
-# Bricks Builder Advanced Child Theme Wiki
