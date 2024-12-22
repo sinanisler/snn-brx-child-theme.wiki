@@ -29,6 +29,7 @@ Define and manage custom fields for various post types:
 - Optionally enable **Repeater Fields** for multiple entries.
 - Save and manage fields directly from the settings interface.
 
+![image](https://github.com/user-attachments/assets/381777eb-b3cb-44e1-b57c-f0c85c0fec3e)
 
 ---
 
