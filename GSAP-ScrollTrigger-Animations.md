@@ -7,13 +7,13 @@
 
 Attribute Key | Description
 -- | --
+style_start-* | CSS styles to apply at the start of the animation (e.g., style_start-opacity:0).
+style_end-* | CSS styles to apply at the end of the animation (e.g., style_end-opacity:1).
 x, y | Initial position offset (e.g., x:100, y:-50).
 o | Initial opacity (e.g., o:0.5).
 s | Initial scale (e.g., s:0.8).
 r | Rotation value (degrees, e.g., r:360).
 axis | Rotation axis (X, Y, Z). Defaults to Z.
-style_start-* | CSS styles to apply at the start of the animation (e.g., style_start-opacity:0).
-style_end-* | CSS styles to apply at the end of the animation (e.g., style_end-opacity:1).
 splittext | Splits text into individual characters for animation (true or false).
 stagger | Delay between animations of each character (e.g., stagger:0.2).
 trigger | Element to trigger the animation (body or element selector).
