@@ -19,6 +19,7 @@ Manage Gutenberg editor settings:
 
 ### **Color Sync Between Bricks and Block Editor**
 Synchronize color palettes between the Bricks builder and the Gutenberg block editor. This ensures consistency across editing environments.
+![image](https://github.com/user-attachments/assets/8a9e0165-6abc-4258-a632-c276f43f3236)
 
 ---
 
@@ -28,7 +29,6 @@ Define and manage custom fields for various post types:
 - Optionally enable **Repeater Fields** for multiple entries.
 - Save and manage fields directly from the settings interface.
 
-![image](https://github.com/user-attachments/assets/8a9e0165-6abc-4258-a632-c276f43f3236)
 
 ---
 
