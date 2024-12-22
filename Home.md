@@ -2,7 +2,6 @@
 
 ![image](https://github.com/user-attachments/assets/d03487a0-64fa-4642-9277-73ccbec87152)
 
-## Documentation for Features and Settings
 
 ### **Auto Update Bricks Theme**
 Enabling this feature ensures that the Bricks theme (main theme only) is automatically updated whenever a new version is available. This feature is configurable via the settings field "Auto Update Bricks Theme (Main Theme Only)" in the **SNN Settings** section.
