@@ -92,7 +92,6 @@
 
 ---
 
-Here’s a continuation with more examples, including extensive use of `style_start-*` and `style_end-*` for highly customized animations:
 
 ---
 
