@@ -1,15 +1,19 @@
 # SNN BRX - Bricks Builder Advanced Child Theme Wiki
 
+![image](https://github.com/user-attachments/assets/d03487a0-64fa-4642-9277-73ccbec87152)
+
 ## Documentation for Features and Settings
 
 ### **Auto Update Bricks Theme**
 Enabling this feature ensures that the Bricks theme (main theme only) is automatically updated whenever a new version is available. This feature is configurable via the settings field "Auto Update Bricks Theme (Main Theme Only)" in the **SNN Settings** section.
+![image](https://github.com/user-attachments/assets/f05432ad-ce71-45b9-b037-afb017ef4e2f)
 
 ---
 
 ### **Block Editor Settings**
 Manage Gutenberg editor settings:
 - **Disable Core Blocks**: Allows you to disable specific blocks in the editor. A checklist of blocks is available where you can select which ones to disable.
+![image](https://github.com/user-attachments/assets/59b6324c-e728-45b8-8bd3-32d5e51a1a83)
 
 ---
 
@@ -23,42 +27,45 @@ Define and manage custom fields for various post types:
 - Add custom fields with group name, field name, field type (e.g., text, number, media), and associated post type.
 - Optionally enable **Repeater Fields** for multiple entries.
 - Save and manage fields directly from the settings interface.
+![image](https://github.com/user-attachments/assets/8a9e0165-6abc-4258-a632-c276f43f3236)
 
 ---
 
 ### **Disable File Editing**
 Restricts file editing capabilities in the WordPress admin panel for enhanced security.
+![image](https://github.com/user-attachments/assets/8a22737f-175d-4d64-b840-2979f90c35a8)
 
 ---
 
 ### **Disable WP JSON If Not Logged In**
 Restrict access to the WordPress REST API for unauthenticated users, returning a `401 Unauthorized` response for restricted requests.
+![image](https://github.com/user-attachments/assets/8e9fbd5a-4293-4d2f-94b5-79e612d7b549)
 
 ---
 
 ### **Disable XML-RPC**
 Disables the XML-RPC feature in WordPress, improving site security by preventing external applications from accessing it.
-
----
-
-### **Documentation Settings Page**
-This section provides an overview of the features and their settings for easy reference and management.
+![image](https://github.com/user-attachments/assets/a9a59ebd-dee0-4171-be1a-a5137f53647c)
 
 ---
 
 ### **Enqueue GSAP Library**
 Adds the **GSAP (GreenSock Animation Platform)** library and associated scripts to the site for advanced animations:
 - Includes `gsap.min.js`, `ScrollTrigger.min.js`, and custom scripts for data-based animations.
+https://github.com/sinanisler/snn-brx-child-theme/wiki/GSAP-ScrollTrigger-Animations
+![image](https://github.com/user-attachments/assets/14e7ecde-0246-4e02-8057-46c67a3944b0)
 
 ---
 
 ### **File Size Column in Media Library**
 Displays the file size of media items directly in the Media Library, providing a quick overview of uploaded content sizes.
+![image](https://github.com/user-attachments/assets/dd2ac76e-0e64-42b4-adf6-fa22504b3e1f)
 
 ---
 
 ### **Login Error Message Customization**
 Allows customization of the error message displayed when users input incorrect login credentials.
+![image](https://github.com/user-attachments/assets/fcf2314e-8fe0-4b77-aa98-d8ce44b4961b)
 
 ---
 
@@ -66,23 +73,22 @@ Allows customization of the error message displayed when users input incorrect l
 Customize the logo and URL on the WordPress login page:
 - **Logo URL**: Set a custom logo.
 - **Logo Link URL**: Specify the URL where the logo links.
+![image](https://github.com/user-attachments/assets/9f358407-dff3-4052-9cff-4ab5d217fa81)
+
 
 ---
 
 ### **Login Math Captcha**
 Adds a math-based captcha to the login form to enhance security. Invalid or empty answers result in an error message.
+![image](https://github.com/user-attachments/assets/192e700e-7c1a-4a8c-aac7-908aa58e69a8)
+![image](https://github.com/user-attachments/assets/8955e59d-6ec6-4d29-b790-61e214d7ded5)
 
----
-
-### **Mail Double Opt-In Verification**
-Handles email verification for form submissions:
-- Verifies email addresses and updates the database.
-- Displays success or error messages based on the verification status.
 
 ---
 
 ### **Move Bricks Menu**
 Moves the Bricks menu item to the end of the WordPress admin menu for better organization. Configurable via **SNN Settings**.
+![image](https://github.com/user-attachments/assets/8bffbd70-79a2-4145-953d-c51569a51af5)
 
 ---
 
@@ -91,16 +97,19 @@ Define and manage custom post types:
 - Specify post type name, slug, and visibility (private/public).
 - Add or remove post types dynamically.
 - Supports REST API integration and various WordPress features.
+![image](https://github.com/user-attachments/assets/a3b94eee-9c1c-46e5-84fb-ce63038533df)
 
 ---
 
 ### **Remove RSS Feeds**
 Removes RSS feed links from the site to minimize unnecessary resource exposure.
+![image](https://github.com/user-attachments/assets/dbe08928-4217-49bc-96a3-346ae924686d)
 
 ---
 
 ### **Remove WP Version**
 Hides the WordPress version from the site's source code, improving security against automated attacks.
+![image](https://github.com/user-attachments/assets/ab972ea0-9a4c-468d-8248-9070ba1c84c1)
 
 ---
 
@@ -115,7 +124,8 @@ Configure various security-related options, such as:
 Simple SMTP settings for reliable email delivery:
 - Configure SMTP host, port, username, and password.
 - Enable encryption options (TLS/SSL).
-- Supports custom "From" addresses.
+
+![image](https://github.com/user-attachments/assets/e744c624-7809-4451-8f9c-16af15ffc234)
 
 ---
 
@@ -123,24 +133,23 @@ Simple SMTP settings for reliable email delivery:
 Manage custom taxonomies:
 - Define name, slug, hierarchical structure, and associated post types.
 - Dynamically add or remove taxonomies.
+![image](https://github.com/user-attachments/assets/902bffb5-406e-4da2-b3cb-179d113888d1)
 
 ---
 
 ### **Theme JSON Styles**
 Provides an interface to edit the `theme.json` file for block themes:
 - Manage layout sizes, spacing units, typography, color palettes, and more.
-- Direct JSON editing is also supported with a live preview.
+- Direct JSON editing is also supported with a live preview for colors.
+![image](https://github.com/user-attachments/assets/2da9cb13-4914-4b5e-b85c-f4064a9f896f)
 
----
-
-### **WP Admin Footer Inline CSS**
-Allows you to inject custom CSS styles into the WordPress admin footer for additional customization.
 
 ---
 
 ### **WP Revision Limit**
 Set a maximum limit for post revisions:
 - Helps optimize database performance by limiting stored revisions.
+![image](https://github.com/user-attachments/assets/829bb1f2-49f8-426a-8e99-4c3e4ce5a162)
 
 ---
 
