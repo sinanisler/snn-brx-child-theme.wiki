@@ -31,6 +31,10 @@ Define and manage custom fields for various post types:
 
 ![image](https://github.com/user-attachments/assets/381777eb-b3cb-44e1-b57c-f0c85c0fec3e)
 
+Custom Fields are compatible with the all native bricks elements just like other Custom Field Plugins.
+![image](https://github.com/user-attachments/assets/9e5ad2f3-3b8b-4a56-b310-ee9c6090033c)
+
+
 ---
 
 ### **Disable File Editing**
