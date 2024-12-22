@@ -108,9 +108,9 @@ Moves the Bricks menu item to the end of the WordPress admin menu for better org
 Define and manage custom post types:
 - Specify post type name, slug, and visibility (private/public).
 - Add or remove post types dynamically.
-- Supports REST API integration and various WordPress features.
 
-![image](https://github.com/user-attachments/assets/a3b94eee-9c1c-46e5-84fb-ce63038533df)
+![image](https://github.com/user-attachments/assets/c9c847b7-131c-4fc3-83f1-4d734a2d5b54)
+
 
 ---
 
