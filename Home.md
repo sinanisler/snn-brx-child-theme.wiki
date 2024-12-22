@@ -1,4 +1,4 @@
-# SNN BRX - Bricks Builder Advanced Child Theme Wiki
+### SNN BRX - Bricks Builder Advanced Child Theme Wiki
 
 ![image](https://github.com/user-attachments/assets/d03487a0-64fa-4642-9277-73ccbec87152)
 
