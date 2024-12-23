@@ -175,7 +175,7 @@ Set a maximum limit for post revisions:
 
 ---
 
-### **Custom Login / Register Page **
+### **Custom Login / Register Page**
 
 - Design and Disclaimer Login / Register Text
 
