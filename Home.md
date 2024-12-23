@@ -184,6 +184,23 @@ Set a maximum limit for post revisions:
 
 ![image](https://github.com/user-attachments/assets/7ed291de-8da6-4150-a3e5-678bf34f9baa)
 
+---
 
+
+### **Custom Code Ready functions.php (Warning Use Carefully)**
+
+
+Last but not least this theme is ready for your custom codes.
+You can add your custom JS and CSS to <head> as first codes or just before </body>
+
+If you need to load and run a css or js as fast as possible add code to the head section.
+
+If you need to run a code and you want to be sure it wil lbe run and not overwrited add code to footer section.
+
+This code hooks are same thing with your snippet plugins. 
+So because you may break your website **be sure you know what you are doing if you dont just use a snippet plugin please** dont risk crashing your site :)
+
+
+![image](https://github.com/user-attachments/assets/eecfee56-53e6-4d91-b9e4-f8912e2f8b15)
 
 
