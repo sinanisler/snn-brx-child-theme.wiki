@@ -148,12 +148,6 @@ Hides the WordPress version from the site's source code, improving security agai
 
 ![image](https://github.com/user-attachments/assets/ab972ea0-9a4c-468d-8248-9070ba1c84c1)
 
----
-
-### **Security Settings Page**
-Configure various security-related options, such as:
-- Math Captcha for login forms.
-- REST API and XML-RPC restrictions.
 
 ---
 
