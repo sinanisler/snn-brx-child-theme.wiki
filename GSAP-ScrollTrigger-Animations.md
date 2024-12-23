@@ -232,15 +232,6 @@ pinSpacing | Define pin spacing behavior (margin, padding, false).
 
 ---
 
-### Example 23: **Color Gradient Transition**
-- **What Happens**: The background transitions from one gradient to another.
-- **Data Value**:
-  ```plaintext
-  style_start-background:linear-gradient(to right, red, yellow), style_end-background:linear-gradient(to right, blue, green), start:top 90%, end:bottom 10%, scrub:true
-  ```
-
----
-
 ### Example 24: **Rotation and Scaling Combination**
 - **What Happens**: The element rotates 360 degrees while scaling up from 50% to 100%.
 - **Data Value**:
