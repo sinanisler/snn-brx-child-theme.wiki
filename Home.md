@@ -25,9 +25,11 @@ Define and manage custom fields for various post types:
 - Optionally enable **Repeater Fields** for multiple entries.
 - Save and manage fields directly from the settings interface.
 
-![image](https://github.com/user-attachments/assets/381777eb-b3cb-44e1-b57c-f0c85c0fec3e)
+![image](https://github.com/user-attachments/assets/94995a8a-55dd-47c9-bda8-e84c22d39dc8)
+
 
 Custom Fields are compatible with the all native bricks elements just like other Custom Field Plugins.
+I didnt see any issue with my tests if you find any create new bug report here https://github.com/sinanisler/snn-brx-child-theme/issues
 ![image](https://github.com/user-attachments/assets/9e5ad2f3-3b8b-4a56-b310-ee9c6090033c)
 
 ---
