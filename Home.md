@@ -191,7 +191,8 @@ Set a maximum limit for post revisions:
 
 
 Last but not least this theme is ready for your custom codes.
-You can add your custom JS and CSS to <head> as first codes or just before </body>
+
+You can add your custom JS and CSS to < head > as first codes or just before < /body >
 
 If you need to load and run a css or js as fast as possible add code to the head section.
 
