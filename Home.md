@@ -119,6 +119,7 @@ Customize the logo and URL on the WordPress login page:
 
 ### **Login Math Captcha**
 Adds a math-based captcha to the login form to enhance security. Invalid or empty answers result in an error message.
+This stops majority of the bad intentions bots but ofcourse it is not perfect solution. Network level firewalls always better.
 
 ![image](https://github.com/user-attachments/assets/192e700e-7c1a-4a8c-aac7-908aa58e69a8)
 
