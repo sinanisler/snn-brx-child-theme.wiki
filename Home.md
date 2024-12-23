@@ -10,7 +10,7 @@
 
 
 
-### **Post Types Settings**
+### **Post Types**
 Define and manage custom post types:
 - Specify post type name, slug, and visibility (private/public).
 - Add or remove post types dynamically.
@@ -19,7 +19,7 @@ Define and manage custom post types:
 
 ---
 
-### **Custom Field Settings**
+### **Custom Fields**
 Define and manage custom fields for various post types:
 - Add custom fields with group name, field name, field type (e.g., text, number, media), and associated post type.
 - Optionally enable **Repeater Fields** for multiple entries.
@@ -32,7 +32,7 @@ Custom Fields are compatible with the all native bricks elements just like other
 
 ---
 
-### **Taxonomy Settings**
+### **Taxonomies**
 Manage custom taxonomies:
 - Define name, slug, hierarchical structure, and associated post types.
 - Dynamically add or remove taxonomies.
