@@ -29,7 +29,8 @@ Define and manage custom fields for various post types:
 
 
 Custom Fields are compatible with the all native bricks elements just like other Custom Field Plugins.
-I didnt see any issue with my tests if you find any create new bug report here https://github.com/sinanisler/snn-brx-child-theme/issues
+
+I didnt find any issues with my tests if you find anything > https://github.com/sinanisler/snn-brx-child-theme/issues
 ![image](https://github.com/user-attachments/assets/9e5ad2f3-3b8b-4a56-b310-ee9c6090033c)
 
 ---
