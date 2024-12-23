@@ -3,6 +3,46 @@
 ![image](https://github.com/user-attachments/assets/d03487a0-64fa-4642-9277-73ccbec87152)
 
 
+---
+---
+---
+---
+
+
+
+### **Post Types Settings**
+Define and manage custom post types:
+- Specify post type name, slug, and visibility (private/public).
+- Add or remove post types dynamically.
+
+![image](https://github.com/user-attachments/assets/c9c847b7-131c-4fc3-83f1-4d734a2d5b54)
+
+---
+
+### **Custom Field Settings**
+Define and manage custom fields for various post types:
+- Add custom fields with group name, field name, field type (e.g., text, number, media), and associated post type.
+- Optionally enable **Repeater Fields** for multiple entries.
+- Save and manage fields directly from the settings interface.
+
+![image](https://github.com/user-attachments/assets/381777eb-b3cb-44e1-b57c-f0c85c0fec3e)
+
+Custom Fields are compatible with the all native bricks elements just like other Custom Field Plugins.
+![image](https://github.com/user-attachments/assets/9e5ad2f3-3b8b-4a56-b310-ee9c6090033c)
+
+---
+
+### **Taxonomy Settings**
+Manage custom taxonomies:
+- Define name, slug, hierarchical structure, and associated post types.
+- Dynamically add or remove taxonomies.
+
+![image](https://github.com/user-attachments/assets/902bffb5-406e-4da2-b3cb-179d113888d1)
+
+
+
+---
+
 ### **Auto Update Bricks Theme**
 Enabling this feature ensures that the Bricks theme (main theme only) is automatically updated whenever a new version is available. This feature is configurable via the settings field "Auto Update Bricks Theme (Main Theme Only)" in the **SNN Settings** section.
 ![image](https://github.com/user-attachments/assets/f05432ad-ce71-45b9-b037-afb017ef4e2f)
@@ -20,20 +60,6 @@ Manage Gutenberg editor settings:
 ### **Color Sync Between Bricks and Block Editor**
 Synchronize color palettes between the Bricks builder and the Gutenberg block editor. This ensures consistency across editing environments.
 ![image](https://github.com/user-attachments/assets/8a9e0165-6abc-4258-a632-c276f43f3236)
-
----
-
-### **Custom Field Settings**
-Define and manage custom fields for various post types:
-- Add custom fields with group name, field name, field type (e.g., text, number, media), and associated post type.
-- Optionally enable **Repeater Fields** for multiple entries.
-- Save and manage fields directly from the settings interface.
-
-![image](https://github.com/user-attachments/assets/381777eb-b3cb-44e1-b57c-f0c85c0fec3e)
-
-Custom Fields are compatible with the all native bricks elements just like other Custom Field Plugins.
-![image](https://github.com/user-attachments/assets/9e5ad2f3-3b8b-4a56-b310-ee9c6090033c)
-
 
 ---
 
@@ -106,15 +132,6 @@ Moves the Bricks menu item to the end of the WordPress admin menu for better org
 
 ![image](https://github.com/user-attachments/assets/8bffbd70-79a2-4145-953d-c51569a51af5)
 
----
-
-### **Post Types Settings**
-Define and manage custom post types:
-- Specify post type name, slug, and visibility (private/public).
-- Add or remove post types dynamically.
-
-![image](https://github.com/user-attachments/assets/c9c847b7-131c-4fc3-83f1-4d734a2d5b54)
-
 
 ---
 
@@ -145,15 +162,6 @@ Simple SMTP settings for reliable email delivery:
 - Enable encryption options (TLS/SSL).
 
 ![image](https://github.com/user-attachments/assets/e744c624-7809-4451-8f9c-16af15ffc234)
-
----
-
-### **Taxonomy Settings**
-Manage custom taxonomies:
-- Define name, slug, hierarchical structure, and associated post types.
-- Dynamically add or remove taxonomies.
-
-![image](https://github.com/user-attachments/assets/902bffb5-406e-4da2-b3cb-179d113888d1)
 
 ---
 
