@@ -175,3 +175,12 @@ Set a maximum limit for post revisions:
 
 ---
 
+### **Custom Login / Register Page **
+
+- Design and Disclaimer Login / Register Text
+
+![image](https://github.com/user-attachments/assets/7ed291de-8da6-4150-a3e5-678bf34f9baa)
+
+
+
+
