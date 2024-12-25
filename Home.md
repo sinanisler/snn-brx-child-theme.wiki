@@ -231,6 +231,8 @@ If you need to run a code and you want to be sure it will be run and will not be
 This code hooks are same thing with your snippet plugins. 
 So because you may break your website **be sure you know what you are doing if you dont just use a snippet plugin please** dont risk crashing your site :)
 
+I take no responsibility if you dont know how to edit your files :D
+
 
 ![image](https://github.com/user-attachments/assets/eecfee56-53e6-4d91-b9e4-f8912e2f8b15)
 
