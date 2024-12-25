@@ -119,6 +119,19 @@ Customize the logo and URL on the WordPress login page:
 
 ---
 
+
+## **Login Page Design and Login Cover Image**
+
+![image](https://github.com/user-attachments/assets/8a59952d-f99c-431b-9e61-98b2be2d359c)
+
+
+![image](https://github.com/user-attachments/assets/62b7d81f-579d-4187-ad00-cac571dbffe2)
+
+
+
+
+---
+
 ## **Login Math Captcha**
 Adds a math-based captcha to the login form to enhance security. Invalid or empty answers result in an error message.
 This stops majority of the bad intentions bots but ofcourse it is not perfect solution. Network level firewalls always better.
