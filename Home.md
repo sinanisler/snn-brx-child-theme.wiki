@@ -189,6 +189,34 @@ Set a maximum limit for post revisions:
 ---
 
 
+### **Advanced Custom Open Street Map and Styles**
+
+- Create your custom maps 
+- Add custom locations
+- Custom Icons
+- Custom Colors
+- Rich Text popups
+
+
+![image](https://github.com/user-attachments/assets/b1d17bb8-8e6e-49f7-8750-687e914b0b5c)
+
+
+
+
+
+---
+---
+---
+---
+
+
+
+
+
+
+
+
+
 ### **Custom Code Ready functions.php (Warning Use Carefully)**
 
 
