@@ -6,7 +6,7 @@
 [![Linkedin Badge](https://img.shields.io/badge/-sinanisler-0072b1?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/sinanisler/ "Connect on LinkedIn")
 
 
-![image](https://github.com/user-attachments/assets/bf6d4f68-2e86-4ed9-8e19-3a0db394e791)
+![image](https://github.com/user-attachments/assets/debba59b-6f72-463f-a6bf-460a6549f70d)
 
 
 ---
