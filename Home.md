@@ -45,7 +45,7 @@ But that is not a issue for me at this moment I will make the UI better later.
 
 
 Custom Fields are compatible with the all native bricks elements just like other Custom Field Plugins.
-If you find any problem please create a issue [https://github.com/sinanisler/snn-brx-child-theme/issues](https://github.com/sinanisler/snn-brx-child-theme/issues)
+If you find any problem create a issue for it [https://github.com/sinanisler/snn-brx-child-theme/issues](https://github.com/sinanisler/snn-brx-child-theme/issues)
 
 ![image](https://github.com/user-attachments/assets/9e5ad2f3-3b8b-4a56-b310-ee9c6090033c)
 
