@@ -239,6 +239,18 @@ Set a maximum limit for post revisions:
 
 
 
+## **404 Logging**
+
+
+![image](https://github.com/user-attachments/assets/e8a94f8a-3c21-4efe-aa6d-05b5d3297a6e)
+
+
+
+
+
+
+
+
 
 ---
 ---
