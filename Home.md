@@ -246,6 +246,10 @@ Set a maximum limit for post revisions:
 
 
 
+## **301 Redirects**
+
+
+![image](https://github.com/user-attachments/assets/05237f1e-9d79-4257-8c77-4bfa5f8bfa5b)
 
 
 
