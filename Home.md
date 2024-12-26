@@ -37,6 +37,12 @@ Define and manage custom fields for various post types:
 
 ![image](https://github.com/user-attachments/assets/94995a8a-55dd-47c9-bda8-e84c22d39dc8)
 
+Fields UI doesnt look as sexy as ACF or MB. 
+But that is not a issue for me at this moment I will make the UI better later.
+
+![image](https://github.com/user-attachments/assets/6ad8d6ef-d128-4a0f-8174-c2293d500a65)
+
+
 
 Custom Fields are compatible with the all native bricks elements just like other Custom Field Plugins.
 
