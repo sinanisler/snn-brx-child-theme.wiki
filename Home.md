@@ -1,12 +1,11 @@
 ## SNN BRX - Bricks Builder Advanced Child Theme Wiki
 
-![image](https://github.com/user-attachments/assets/d03487a0-64fa-4642-9277-73ccbec87152)
+![image](https://github.com/user-attachments/assets/cd597760-68c9-4360-9ec5-2eb3a173c152)
 
 
 ---
 ---
----
----
+
 
 
 ## **White Label the Setting Page**
