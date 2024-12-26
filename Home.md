@@ -9,6 +9,17 @@
 ---
 
 
+## **White Label the Setting Page**
+
+It is possible with a single setting to change the setting page name :) 
+
+You cna name these settings whatever you want. It is all yours. 👍
+
+![image](https://github.com/user-attachments/assets/60275d78-d376-4437-b344-18623fbdc326)
+
+
+---
+
 
 ## **Post Types**
 Define and manage custom post types:
