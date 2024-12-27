@@ -2,7 +2,9 @@
 
 
 
-[![Linkedin Badge](https://img.shields.io/badge/-sinanisler-0072b1?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/sinanisler/ "Connect on LinkedIn")   [![Github All Releases](https://img.shields.io/github/downloads/sinanisler/snn-brx-child-theme/total.svg)](https://sinanisler.com/snn-brx-download)
+[![Linkedin Badge](https://img.shields.io/badge/-sinanisler-0072b1?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/sinanisler/ "Connect on LinkedIn")  
+
+[![Github All Releases](https://sinanisler.com/tool/git-banner/download_count.php/download_count.png)](https://sinanisler.com/snn-brx-download)
 
 If you discover a issue or bug create a [Issue](https://github.com/sinanisler/snn-brx-child-theme/issues) on github. 👍
 
