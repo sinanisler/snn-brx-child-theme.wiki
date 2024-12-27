@@ -47,6 +47,14 @@ pinSpacing | Define pin spacing behavior (margin, padding, false).
   splittext:true, stagger:0.1, y:50, o:0, start:top 75%, end:bottom 25%
   ```
 
+
+Another stagger example animation starts a bit early. You dont want the animation to start late with stagger/splittext together that will only create problems and while finetuning your animation always use markers:true to see where aniamtion starts and ends.
+
+```plaintext
+splittext:true, stagger:0.1, y:50, o:0, start:top 80%, end:bottom 80%
+  ```
+
+
 ---
 
 ### Example 3: **Pinning an Element**
