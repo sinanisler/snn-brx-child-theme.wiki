@@ -262,6 +262,7 @@ Set a maximum limit for post revisions:
 ![image](https://github.com/user-attachments/assets/27fceeea-fbc9-436d-a959-6323a6ae366d)
 
 
+![image](https://github.com/user-attachments/assets/e2244578-c2a1-4bf9-a7f8-b8ae3474af07)
 
 
 
