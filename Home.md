@@ -9,7 +9,7 @@
 If you discover a issue or bug create a [Issue](https://github.com/sinanisler/snn-brx-child-theme/issues) on github. 👍
 
 
-![image](https://github.com/user-attachments/assets/debba59b-6f72-463f-a6bf-460a6549f70d)
+![image](https://github.com/user-attachments/assets/f8bb7ee8-659e-4ca8-9ac3-672a418f446e)
 
 
 
