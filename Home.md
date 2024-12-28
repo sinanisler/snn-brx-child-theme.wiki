@@ -127,12 +127,6 @@ Displays the file size of media items directly in the Media Library, providing a
 
 ![image](https://github.com/user-attachments/assets/dd2ac76e-0e64-42b4-adf6-fa22504b3e1f)
 
----
-
-## **Login Error Message Customization**
-Allows customization of the error message displayed when users input incorrect login credentials.
-
-![image](https://github.com/user-attachments/assets/fcf2314e-8fe0-4b77-aa98-d8ce44b4961b)
 
 ---
 
