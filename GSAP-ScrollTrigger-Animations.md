@@ -35,280 +35,166 @@ startTime | Defines the start time for timeline animations when using multiple a
 
 
 
+Here are **examples** that showcase all features of the animation library:
 
-
----
-
-### Example 1: **Basic Slide and Fade Animation**
-- **What Happens**: The element slides from `(100px, 50px)` to its original position while fading in from 50% opacity to 100%.
-- **Data Value**:
-  ```plaintext
-  x:100, y:50, o:0.5, start:top 90%, end:bottom 10%, scrub:true, markers:true
-  ```
+### 1. **Using `style_start-*` and `style_end-*`**
+```html
+<div data-animate="style_start-opacity:0, style_end-opacity:1, duration:2s">Fade In</div>
+```
+Fades in the element by animating its opacity from 0 to 1 over 2 seconds.
 
 ---
 
-### Example 2: **Text Splitting with Staggered Fade-in**
-- **What Happens**: The text is split into individual characters, which animate one by one with a staggered delay, sliding up 50px and fading in.
-- **Data Value**:
-  ```plaintext
-  splittext:true, stagger:0.1, y:50, o:0, start:top 75%, end:bottom 25%
-  ```
-
-### Example 2.1: **Text Splitting with Staggered Fade-in**
-
-- Another stagger example animation starts a bit early. You dont want the animation to start late with stagger/splittext together that will only create problems and while finetuning your animation always use markers:true to see where aniamtion starts and ends.
-
-```plaintext
-splittext:true, stagger:0.1, y:50, o:0, start:top 80%, end:bottom 80%
-  ```
-
+### 2. **Disabling ScrollTrigger with `scroll:false`**
+```html
+<div data-animate="x:100, opacity:0.5, scroll:false, duration:1.5s">Slide and Fade</div>
+```
+Plays the animation once without scroll interaction, sliding and fading the element.
 
 ---
 
-### Example 3: **Pinning an Element**
-- **What Happens**: The section stays fixed (pinned) at the top of the viewport for 500px of scroll distance, creating a sticky effect. Debugging markers are also displayed.
-- **Data Value**:
-  ```plaintext
-  pin:true, markers:true, start:top top, end:+=500
-  ```
+### 3. **Position Offset with `x` and `y`**
+```html
+<div data-animate="x:50, y:-50, duration:1s">Diagonal Slide</div>
+```
+Slides the element diagonally by offsetting 50px right and 50px up.
 
 ---
 
-### Example 4: **Custom Rotation on Scroll**
-- **What Happens**: The element rotates 360 degrees around the X-axis as the user scrolls. Smooth scrubbing is enabled for a gradual effect.
-- **Data Value**:
-  ```plaintext
-  r:360, axis:X, start:top 80%, end:bottom 20%, scrub:true
-  ```
+### 4. **Opacity Animation with `o` or `opacity`**
+```html
+<div data-animate="o:0, opacity:1, duration:3s">Opacity Change</div>
+```
+Starts at 0 opacity and animates to fully visible over 3 seconds.
 
 ---
 
-### Example 5: **Custom Start and End Styles**
-- **What Happens**: The element starts with 0 opacity and is scaled down to 50%. As the user scrolls, it fades to full opacity and scales back to its original size.
-- **Data Value**:
-  ```plaintext
-  style_start-opacity:0, style_start-transform:scale(0.5), style_end-opacity:1, style_end-transform:scale(1), start:top 75%, end:bottom 25%
-  ```
+### 5. **Scale Animation with `s`**
+```html
+<div data-animate="s:0.5, duration:2s">Scale Up</div>
+```
+The element scales from half its size to full size in 2 seconds.
 
 ---
 
-### Example 6: **Split Text with Rotation**
-- **What Happens**: The text is split into characters, and each character rotates 180 degrees around the Y-axis while fading in. A staggered animation is applied for a sequential effect.
-- **Data Value**:
-  ```plaintext
-  splittext:true, stagger:0.2, r:180, axis:Y, o:0, start:top 80%, end:bottom 20%, scrub:true
-  ```
+### 6. **Rotation Animation with `r`**
+```html
+<div data-animate="r:180, duration:2s">Rotate</div>
+```
+Rotates the element 180° over 2 seconds.
 
 ---
 
-### Example 7: **Full Body Scroll Animation**
-- **What Happens**: The entire page acts as the trigger. The element slides down 100px and fades in from 0 opacity to full opacity. Debugging markers are displayed.
-- **Data Value**:
-  ```plaintext
-  trigger:body, x:0, y:100, o:0, start:top top, end:bottom bottom, scrub:true, markers:true
-  ```
+### 7. **Custom Rotation Axis with `axis`**
+```html
+<div data-animate="r:90, axis:X, duration:2s">Flip</div>
+```
+Flips the element along the X-axis by 90°.
 
 ---
 
-### Example 8: **Staggered Scale and Fade-in**
-- **What Happens**: The text is split into characters, which fade in and scale up from 50% size to their original size. The animation occurs with a staggered delay for each character.
-- **Data Value**:
-  ```plaintext
-  splittext:true, stagger:0.1, o:0, s:0.5, style_end-opacity:1, style_end-scale:1, start:top 90%, end:bottom 10%
-  ```
+### 8. **Custom `duration` and `delay`**
+```html
+<div data-animate="duration:1.5s, delay:0.5s, x:-100">Delayed Slide</div>
+```
+Delays the slide animation by 0.5 seconds and runs for 1.5 seconds.
 
 ---
 
-### Example 9: **Horizontal Slide**
-- **What Happens**: The element slides in horizontally from the left (-100px) to its original position as the user scrolls.
-- **Data Value**:
-  ```plaintext
-  x:-100, start:top 75%, end:bottom 25%, scrub:true
-  ```
+### 9. **Split Text with `splittext`**
+```html
+<div data-animate="splittext:true, duration:2s, stagger:0.1">Animate Text</div>
+```
+Splits text into characters and animates each one with a 0.1s stagger.
 
 ---
 
-### Example 10: **Pinning with a Toggle Class**
-- **What Happens**: The element is pinned during scrolling, and a CSS class (`active`) is toggled when the animation starts. Debugging markers are displayed to help visualize the animation trigger points.
-- **Data Value**:
-  ```plaintext
-  pin:true, toggleClass:active, markers:true, start:top top, end:+=400
-  ```
+### 10. **Using `trigger`, `start`, and `end`**
+```html
+<div data-animate="trigger:.section, start:top 75%, end:bottom 25%, x:100, duration:1.5s">Custom Trigger</div>
+```
+Starts when `.section` reaches 75% of the viewport and ends at 25%.
 
 ---
 
+### 11. **Scroll Scrubbing with `scrub`**
+```html
+<div data-animate="x:100, scrub:true, duration:5s">Scrubbing</div>
+```
+Smoothly animates the element 100px horizontally as you scroll.
 
 ---
 
-### Example 11: **Scaling and Opacity Transition**
-- **What Happens**: The element starts completely transparent and scaled down to 25%. It gradually scales up to full size and full opacity as you scroll.
-- **Data Value**:
-  ```plaintext
-  style_start-opacity:0, style_start-transform:scale(0.25), style_end-opacity:1, style_end-transform:scale(1), start:top 80%, end:bottom 20%, scrub:true
-  ```
+### 12. **Pinning with `pin`**
+```html
+<div data-animate="pin:true, duration:2s, x:200">Pinned Animation</div>
+```
+Pins the element in place while animating it 200px to the right.
 
 ---
 
-### Example 12: **Color Transition**
-- **What Happens**: The background color transitions from red to blue as the user scrolls.
-- **Data Value**:
-  ```plaintext
-  style_start-background-color:red, style_end-background-color:blue, start:top 90%, end:bottom 10%, scrub:true
-  ```
+### 13. **Showing Debug Markers with `markers`**
+```html
+<div data-animate="x:100, markers:true, duration:2s">Debug Markers</div>
+```
+Displays ScrollTrigger debug markers.
 
 ---
 
-### Example 13: **Font Size and Letter Spacing Animation**
-- **What Happens**: The text starts with a small font size and tight letter spacing. It grows in size and spreads out the letters during the scroll.
-- **Data Value**:
-  ```plaintext
-  style_start-font-size:12px, style_start-letter-spacing:-2px, style_end-font-size:24px, style_end-letter-spacing:2px, start:top 75%, end:bottom 25%, scrub:true
-  ```
+### 14. **Toggle CSS Class with `toggleClass`**
+```html
+<div data-animate="toggleClass:highlight, x:50, duration:1s">Toggle Class</div>
+```
+Adds the `highlight` class to the element during the animation.
 
 ---
 
-### Example 14: **Border Radius Morphing**
-- **What Happens**: The element starts with sharp corners (`0px` border radius) and morphs into a circular shape (`50%` border radius).
-- **Data Value**:
-  ```plaintext
-  style_start-border-radius:0px, style_end-border-radius:50%, start:top 80%, end:bottom 20%, scrub:true
-  ```
+### 15. **Adjusting `pinSpacing`**
+```html
+<div data-animate="pin:true, pinSpacing:false, duration:1s">No Pin Spacing</div>
+```
+Pins the element without adding additional spacing to its layout.
 
 ---
 
-### Example 15: **3D Transformations**
-- **What Happens**: The element starts rotated along the X-axis and slightly scaled down. It rotates back to its normal position and scales up to full size.
-- **Data Value**:
-  ```plaintext
-  style_start-transform:rotateX(-45deg) scale(0.8), style_end-transform:rotateX(0deg) scale(1), start:top 85%, end:bottom 15%, scrub:true
-  ```
+### 16. **Rebuild Animation on Refresh with `invalidateOnRefresh`**
+```html
+<div data-animate="invalidateOnRefresh:true, x:-100, duration:2s">Responsive Animation</div>
+```
+Rebuilds the animation on resize or page refresh for responsiveness.
 
 ---
 
-### Example 16: **Opacity and Blur Effect**
-- **What Happens**: The element fades in while becoming sharper (from `blur(10px)` to `blur(0px)`).
-- **Data Value**:
-  ```plaintext
-  style_start-opacity:0, style_start-filter:blur(10px), style_end-opacity:1, style_end-filter:blur(0px), start:top 90%, end:bottom 10%, scrub:true
-  ```
+### 17. **Immediate Render with `immediateRender`**
+```html
+<div data-animate="immediateRender:true, x:50, duration:1.5s">Immediate Start</div>
+```
+Ensures the animation starts rendering immediately upon definition.
 
 ---
 
-### Example 17: **Combination of Multiple Properties**
-- **What Happens**: The element starts semi-transparent, scaled down, and rotated. It transitions to full opacity, full size, and its original rotation.
-- **Data Value**:
-  ```plaintext
-  style_start-opacity:0.5, style_start-transform:scale(0.5) rotate(-15deg), style_end-opacity:1, style_end-transform:scale(1) rotate(0deg), start:top 80%, end:bottom 20%, scrub:true
-  ```
+### 18. **Using `startTime` for Timelines**
+```html
+<div data-animate="x:100, duration:1s, startTime:0.5s; opacity:0, duration:1s, startTime:1s">Timeline Control</div>
+```
+Sequences animations with precise start times for a timeline effect.
 
 ---
 
-### Example 18: **Height Expansion**
-- **What Happens**: The element starts with a height of 0px and expands to its full height during scrolling.
-- **Data Value**:
-  ```plaintext
-  style_start-height:0px, style_end-height:100%, start:top 85%, end:bottom 15%, scrub:true
-  ```
+### 19. **Combining Multiple Features**
+```html
+<div data-animate="style_start-opacity:0, style_end-opacity:1, splittext:true, stagger:0.2, duration:2s">Complex Text</div>
+```
+Fades in text split into characters, staggering each with a 0.2s delay.
 
 ---
 
-### Example 19: **Skew Effect**
-- **What Happens**: The element starts skewed and gradually corrects itself to a normal position.
-- **Data Value**:
-  ```plaintext
-  style_start-transform:skew(10deg, 10deg), style_end-transform:skew(0deg, 0deg), start:top 75%, end:bottom 25%, scrub:true
-  ```
+### 20. **Full Timeline with `;`**
+```html
+<div data-animate="x:100, duration:1s; opacity:0, duration:1s; s:1.5, duration:2s; r:360, duration:3s">Advanced Timeline</div>
+```
+Creates a complete timeline animation that moves, fades, scales, and rotates the element in sequence.
 
 ---
 
-### Example 20: **Multiple Text Animations**
-- **What Happens**: Text is split into characters, and each character animates with a fade-in, scaling up, and color transition (from gray to black) with a staggered delay.
-- **Data Value**:
-  ```plaintext
-  splittext:true, stagger:0.15, style_start-color:gray, style_start-transform:scale(0.5), style_end-color:black, style_end-transform:scale(1), o:0, start:top 85%, end:bottom 15%, scrub:true
-  ```
-
----
-
-### Example 21: **Shadow Effect Animation**
-- **What Happens**: The box shadow of the element grows darker and more pronounced as you scroll.
-- **Data Value**:
-  ```plaintext
-  style_start-box-shadow:0px 0px 0px rgba(0,0,0,0), style_end-box-shadow:10px 10px 20px rgba(0,0,0,0.5), start:top 80%, end:bottom 20%, scrub:true
-  ```
-
----
-
-### Example 22: **Width Expansion**
-- **What Happens**: The element grows horizontally from `0%` to `100%` width.
-- **Data Value**:
-  ```plaintext
-  style_start-width:0%, style_end-width:100%, start:top 75%, end:bottom 25%, scrub:true
-  ```
-
----
-
-### Example 24: **Rotation and Scaling Combination**
-- **What Happens**: The element rotates 360 degrees while scaling up from 50% to 100%.
-- **Data Value**:
-  ```plaintext
-  style_start-transform:rotate(0deg) scale(0.5), style_end-transform:rotate(360deg) scale(1), start:top 80%, end:bottom 20%, scrub:true
-  ```
-
----
-
-### Example 25: **Sequential Color Animation**
-- **What Happens**: Text characters fade in sequentially while changing color from blue to black.
-- **Data Value**:
-  ```plaintext
-  splittext:true, stagger:0.1, style_start-color:blue, style_end-color:black, start:top 85%, end:bottom 15%, scrub:true
-  ```
-
----
-
-### Example 26: **Vertical Flip Effect**
-- **What Happens**: The element flips vertically from an upside-down position to its original state.
-- **Data Value**:
-  ```plaintext
-  style_start-transform:rotateX(180deg), style_end-transform:rotateX(0deg), start:top 75%, end:bottom 25%, scrub:true
-  ```
-
----
-
-### Example 27: **Opacity and Grayscale Transition**
-- **What Happens**: The element starts as grayscale and fades into full color.
-- **Data Value**:
-  ```plaintext
-  style_start-filter:grayscale(100%), style_end-filter:grayscale(0%), start:top 90%, end:bottom 10%, scrub:true
-  ```
-
----
-
-### Example 28: **Parallax Scrolling**
-- **What Happens**: The element moves slower than the scroll speed, creating a parallax effect.
-- **Data Value**:
-  ```plaintext
-  x:0, y:50, style_start-transform:translateY(0px), style_end-transform:translateY(-100px), start:top 90%, end:bottom 10%, scrub:true
-  ```
-
----
-
-### Example 29: **Background Image Zoom**
-- **What Happens**: The background image zooms in as the user scrolls.
-- **Data Value**:
-  ```plaintext
-  style_start-background-size:100%, style_end-background-size:120%, start:top 85%, end:bottom 15%, scrub:true
-  ```
-
----
-
-### Example 30: **Multi-Axis Rotation**
-- **What Happens**: The element rotates along both the X and Y axes during scrolling.
-- **Data Value**:
-  ```plaintext
-  style_start-transform:rotateX(0deg) rotateY(0deg), style_end-transform:rotateX(360deg) rotateY(360deg), start:top 80%, end:bottom 20%, scrub:true
-  ```
-
----
 
