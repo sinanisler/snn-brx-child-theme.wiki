@@ -2,9 +2,13 @@
 
 
 Use comma     ,       to separete each property
+
 Use semicolon      ;         to create timeline animation
-
-
+.
+.
+.
+.
+.
 
 Attribute Key | Description
 -- | --
