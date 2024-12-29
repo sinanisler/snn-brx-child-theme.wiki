@@ -9,7 +9,7 @@ Attribute Key | Description
 -- | --
 style_start-* | CSS styles to apply at the start of the animation (e.g., style_start-opacity:0).
 style_end-* | CSS styles to apply at the end of the animation (e.g., style_end-opacity:1).
-scroll | ScrollTrigger is default but you can disable with scroll:false. This makes the animation play ones.
+scroll | ScrollTrigger is enabled by default but can be disabled with scroll:false. Plays the animation once.
 x, y | Initial position offset for animation (e.g., x:100, y:-50).
 o or opacity | Initial opacity value (e.g., o:0.5 or opacity:0.5).
 s or scale | Initial scale value (e.g., s:0.8).
@@ -29,6 +29,7 @@ toggleClass | CSS class to toggle during the animation (e.g., toggleClass:active
 pinSpacing | Defines pin spacing behavior. Options are margin, padding, or false (e.g., pinSpacing:false).
 invalidateOnRefresh | Rebuilds the animation on refresh or resize. Automatically applied when scroll is enabled.
 immediateRender | If true, animation starts rendering immediately when defined. Automatically applied when scroll is enabled.
+startTime | Defines the start time for timeline animations when using multiple animations in a timeline.
 
 
 
