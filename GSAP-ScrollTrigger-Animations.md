@@ -41,7 +41,7 @@ startTime | Defines the start time for timeline animations when using multiple a
 
 
 
-Here are **xamples** that showcase all features of the animation library:
+Here are **examples** that showcase all features of the animation library:
 
 ###  **Using `style_start-*` and `style_end-*`**
 ```html
