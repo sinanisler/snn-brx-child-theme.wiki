@@ -43,7 +43,7 @@ startTime | Defines the start time for timeline animations when using multiple a
 
 Here are **xamples** that showcase all features of the animation library:
 
-### 1. **Using `style_start-*` and `style_end-*`**
+###  **Using `style_start-*` and `style_end-*`**
 ```html
 style_start-opacity:0, style_end-opacity:1, duration:2s
 ```
@@ -51,7 +51,7 @@ Fades in the element by animating its opacity from 0 to 1 over 2 seconds.
 
 ---
 
-### 2. **Disabling ScrollTrigger with `scroll:false`**
+###  **Disabling ScrollTrigger with `scroll:false`**
 ```html
 x:100, opacity:0.5, scroll:false, duration:1.5s
 ```
@@ -59,7 +59,7 @@ Plays the animation once without scroll interaction, sliding and fading the elem
 
 ---
 
-### 3. **Position Offset with `x` and `y`**
+###  **Position Offset with `x` and `y`**
 ```html
 x:50, y:-50, duration:1s
 ```
@@ -67,7 +67,7 @@ Slides the element diagonally by offsetting 50px right and 50px up.
 
 ---
 
-### 4. **Opacity Animation with `o` or `opacity`**
+###  **Opacity Animation with `o` or `opacity`**
 ```html
 o:0, opacity:1, duration:3s
 ```
@@ -75,7 +75,7 @@ Starts at 0 opacity and animates to fully visible over 3 seconds.
 
 ---
 
-### 5. **Scale Animation with `s`**
+###  **Scale Animation with `s`**
 ```html
 s:0.5, duration:2s
 ```
@@ -83,7 +83,7 @@ The element scales from half its size to full size in 2 seconds.
 
 ---
 
-### 6. **Rotation Animation with `r`**
+### **Rotation Animation with `r`**
 ```html
 r:180, duration:2s
 ```
@@ -91,7 +91,7 @@ Rotates the element 180° over 2 seconds.
 
 ---
 
-### 7. **Custom Rotation Axis with `axis`**
+###  **Custom Rotation Axis with `axis`**
 ```html
 r:90, axis:X, duration:2s
 ```
@@ -99,7 +99,7 @@ Flips the element along the X-axis by 90°.
 
 ---
 
-### 8. **Custom `duration` and `delay`**
+###  **Custom `duration` and `delay`**
 ```html
 duration:1.5s, delay:0.5s, x:-100
 ```
@@ -107,7 +107,7 @@ Delays the slide animation by 0.5 seconds and runs for 1.5 seconds.
 
 ---
 
-### 9. **Split Text with `splittext`**
+###  **Split Text with `splittext`**
 ```html
 splittext:true, duration:2s, stagger:0.1
 ```
@@ -115,7 +115,7 @@ Splits text into characters and animates each one with a 0.1s stagger.
 
 ---
 
-### 10. **Using `trigger`, `start`, and `end`**
+###  **Using `trigger`, `start`, and `end`**
 ```html
 trigger:.section, start:top 75%, end:bottom 25%, x:100, duration:1.5s
 ```
@@ -123,7 +123,7 @@ Starts when `.section` reaches 75% of the viewport and ends at 25%.
 
 ---
 
-### 11. **Scroll Scrubbing with `scrub`**
+###  **Scroll Scrubbing with `scrub`**
 ```html
 x:100, scrub:true, duration:5s
 ```
@@ -131,7 +131,7 @@ Smoothly animates the element 100px horizontally as you scroll.
 
 ---
 
-### 12. **Pinning with `pin`**
+###  **Pinning with `pin`**
 ```html
 pin:true, duration:2s, x:200
 ```
@@ -139,7 +139,7 @@ Pins the element in place while animating it 200px to the right.
 
 ---
 
-### 13. **Showing Debug Markers with `markers`**
+### **Showing Debug Markers with `markers`**
 ```html
 x:100, markers:true, duration:2s
 ```
@@ -147,7 +147,7 @@ Displays ScrollTrigger debug markers.
 
 ---
 
-### 14. **Toggle CSS Class with `toggleClass`**
+###  **Toggle CSS Class with `toggleClass`**
 ```html
 toggleClass:highlight, x:50, duration:1s
 ```
@@ -155,7 +155,7 @@ Adds the `highlight` class to the element during the animation.
 
 ---
 
-### 15. **Adjusting `pinSpacing`**
+###  **Adjusting `pinSpacing`**
 ```html
 pin:true, pinSpacing:false, duration:1s
 ```
@@ -163,7 +163,7 @@ Pins the element without adding additional spacing to its layout.
 
 ---
 
-### 16. **Rebuild Animation on Refresh with `invalidateOnRefresh`**
+###  **Rebuild Animation on Refresh with `invalidateOnRefresh`**
 ```html
 invalidateOnRefresh:true, x:-100, duration:2s
 ```
@@ -171,7 +171,7 @@ Rebuilds the animation on resize or page refresh for responsiveness.
 
 ---
 
-### 17. **Immediate Render with `immediateRender`**
+###  **Immediate Render with `immediateRender`**
 ```html
 immediateRender:true, x:50, duration:1.5s
 ```
@@ -179,7 +179,7 @@ Ensures the animation starts rendering immediately upon definition.
 
 ---
 
-### 18. **Using `startTime` for Timelines**
+###  **Using `startTime` for Timelines**
 ```html
 x:100, duration:1s, startTime:0.5s; opacity:0, duration:1s, startTime:1s
 ```
@@ -187,7 +187,7 @@ Sequences animations with precise start times for a timeline effect.
 
 ---
 
-### 19. **Combining Multiple Features**
+### **Combining Multiple Features**
 ```html
 style_start-opacity:0, style_end-opacity:1, splittext:true, stagger:0.2, duration:2s
 ```
@@ -195,7 +195,7 @@ Fades in text split into characters, staggering each with a 0.2s delay.
 
 ---
 
-### 20. **Full Timeline with `;`**
+### **Full Timeline with `;`**
 ```html
 x:100, duration:1s; opacity:0, duration:1s; s:1.5, duration:2s; r:360, duration:3s
 ```
