@@ -22,6 +22,7 @@ x, y | Initial position offset for animation (e.g., x:100, y:-50).
 o or opacity | Initial opacity value (e.g., o:0.5 or opacity:0.5).
 s or scale | Initial scale value (e.g., s:0.8).
 r or rotate | Rotation value in degrees (e.g., r:360).
+style_start-backgroundPosition | Can be used for background position start and end.
 axis | Rotation axis (X, Y, Z). Defaults to Z.
 duration | Animation duration in seconds (e.g., duration:1.5s).
 delay | Delay before the animation starts, in seconds (e.g., delay:0.5s).
