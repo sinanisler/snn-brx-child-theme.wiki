@@ -197,6 +197,13 @@ Simple SMTP settings for reliable email delivery:
 
 ![image](https://github.com/user-attachments/assets/e744c624-7809-4451-8f9c-16af15ffc234)
 
+
+## **Mail Logging Page**
+
+
+![image](https://github.com/user-attachments/assets/68d02e9f-9b6f-48a4-8457-0d7f27ae48b8)
+
+
 ---
 
 ## **Theme JSON Styles**
