@@ -1,5 +1,7 @@
 ### Animation Descriptions and Corresponding `data-animate` Values
 
+> [!WARNING]  
+> DO NOT ENABLE GSAP SETTING IF YOU ALREADY HAVE ANOTHER GSAP PLUGIN INSTALLED !
 
 Use comma     ,       to separete each property
 
