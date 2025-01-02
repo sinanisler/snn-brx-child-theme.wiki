@@ -47,11 +47,11 @@ Define and manage custom fields for various post types:
 - Add custom fields with group name, field name, field type (e.g., text, number, media), and associated post type.
 - Optionally enable **Repeater Fields** for multiple entries.
 - Save and manage fields directly from the settings interface.
+- Register custom fields to post tyoes or taxonomies
 
-![image](https://github.com/user-attachments/assets/94995a8a-55dd-47c9-bda8-e84c22d39dc8)
+![image](https://github.com/user-attachments/assets/14bcdf8b-419b-4ee2-891f-efee20c0377f)
 
-Fields UI doesnt look as sexy as ACF or MB. 
-But that is not a issue for me at this moment I will make the UI better later.
+
 
 ![image](https://github.com/user-attachments/assets/6ad8d6ef-d128-4a0f-8174-c2293d500a65)
 
