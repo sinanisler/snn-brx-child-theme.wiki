@@ -1,19 +1,11 @@
+### Animation Descriptions and Corresponding `data-animate` Values
+
+
+
 > [!CAUTION]  
 > **DO NOT ENABLE GSAP SETTING IF YOU ALREADY HAVE ANOTHER GSAP/ANIMATION PLUGIN INSTALLED !**
 
 .
-
-
-
-### Animation Descriptions and Corresponding `data-animate` Values
-
-
-Use comma     ,       to separete each property
-
-Use semicolon      ;         to create timeline animation
-
-.
-
 
 
 Attribute Key | Description
