@@ -7,7 +7,6 @@
 [![Linkedin Badge](https://img.shields.io/badge/-sinanisler-0072b1?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/sinanisler/ "Connect on LinkedIn")
 [![Linkedin Badge](https://img.shields.io/badge/-SinanWP-c00b0b?style=flat&logo=Youtube&logoColor=white)](https://www.youtube.com/@sinanwp "Subscribe to YT")
 
-[![Github All Releases](https://sinanisler.com/tool/git-banner/download_count.php/download_count.png?v11)](https://sinanisler.com/snn-brx-download)
 
 If you discover a issue or bug create a [Issue](https://github.com/sinanisler/snn-brx-child-theme/issues) on github. 👍
 
