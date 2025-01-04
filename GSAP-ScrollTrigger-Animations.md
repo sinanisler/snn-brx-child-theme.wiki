@@ -2,8 +2,7 @@
 
 
 
-> [!CAUTION]  
-> **DO NOT ENABLE GSAP SETTING IF YOU ALREADY HAVE ANOTHER GSAP/ANIMATION PLUGIN INSTALLED !**
+
 
 .
 
@@ -37,6 +36,11 @@ pinSpacing | Defines pin spacing behavior. Options are margin, padding, or false
 invalidateOnRefresh | Rebuilds the animation on refresh or resize. Automatically applied when scroll is enabled.
 immediateRender | If true, animation starts rendering immediately when defined. Automatically applied when scroll is enabled.
 startTime | Defines the start time for timeline animations when using multiple animations in a timeline.
+
+
+
+> [!CAUTION]  
+> **IT SHOUDL BE CLEAR ALREADY BUT JUST IN CASE ::: DO NOT ENABLE GSAP SETTING IF YOU ALREADY HAVE ANOTHER GSAP/ANIMATION PLUGIN INSTALLED !**
 
 
 
