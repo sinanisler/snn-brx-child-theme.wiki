@@ -13,7 +13,7 @@ Attribute Key | Description
 style_start-* | CSS styles to apply at the start of the animation (e.g., style_start-opacity:0).
 style_end-* | CSS styles to apply at the end of the animation (e.g., style_end-opacity:1).
 . |  all the javascript style css variables should work fine with style_start and style_end I made some test all the basics ones I tested worked. Like; fontSize, borderWidth, borderColor, BackgroundColor ...etc
- and you dont have to use style_start if you dont want to you just use the style_end and initial state of your dom will be your style_start automaticly. Personaly I do this most of the time I set all the starting css styles with bricks and only animate to style_end thats it.
+. | and you dont have to use style_start if you dont want to you just use the style_end and initial state of your dom will be your style_start automaticly. Personaly I do this most of the time I set all the starting css styles with bricks and only animate to style_end thats it.
 . | .
 scroll | ScrollTrigger is enabled by default but can be disabled with scroll:false. Plays the animation once.
 x, y | Initial position offset for animation (e.g., x:100, y:-50).
