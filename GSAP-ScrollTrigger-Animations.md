@@ -41,7 +41,7 @@
 1. **JavaScript Style Compatibility**:
    - Both `style_start` and `style_end` work seamlessly with any valid JavaScript CSS style object.
    - Examples include `fontSize`, `borderWidth`, `borderColor`, `backgroundColor`, and many more.
-   - Check this [CSS Reference](https://www.w3schools.com/cssref/index.php) and [CodePen Example](https://codepen.io/sinanisler/pen/XJrzqoY) for a complete list of supported styles.
+   - Check this [CSS Reference](https://www.w3schools.com/cssref/index.php) and [CodePen Example](https://codepen.io/sinanisler/pen/XJrzqoY) for a complete list of "most" supported styles. (I dont have time to test all so thats why most supported not all)
 
 2. **Optional `style_start`**:
    - If `style_start` is not provided, the element’s current state in the DOM will automatically be used as the starting style.
