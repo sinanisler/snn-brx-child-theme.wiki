@@ -12,6 +12,8 @@ Attribute Key | Description
 -- | --
 style_start-* | CSS styles to apply at the start of the animation (e.g., style_start-opacity:0).
 style_end-* | CSS styles to apply at the end of the animation (e.g., style_end-opacity:1).
+. | .
+. | .
 scroll | ScrollTrigger is enabled by default but can be disabled with scroll:false. Plays the animation once.
 x, y | Initial position offset for animation (e.g., x:100, y:-50).
 o or opacity | Initial opacity value (e.g., o:0.5 or opacity:0.5).
