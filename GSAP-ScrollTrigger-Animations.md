@@ -6,36 +6,34 @@
 
 .
 
+ 
+ 
 
-Attribute Key | Description
--- | --
-style_start-* | CSS styles to apply at the start of the animation (e.g., style_start-opacity:0).
-style_end-* | CSS styles to apply at the end of the animation (e.g., style_end-opacity:1).
-. |  Not just [native css](https://www.w3schools.com/cssref/index.php) but all the [javascript style css objects](https://codepen.io/sinanisler/pen/XJrzqoY)  should work fine with style_start and style_end I made some test all the basics ones I tested worked. Like; fontSize, borderWidth, borderColor, backgroundColor ...etc
-. | and you dont have to use style_start if you dont want to you just use the style_end and initial state of your dom will be your style_start automaticly. Personaly I do this most of the time I set all the starting css styles with bricks and only animate to style_end thats it.
-. | .
-scroll | ScrollTrigger is enabled by default but can be disabled with **scroll:false**. Plays the animation once.
-x, y | Initial position offset for animation (e.g., x:100, y:-50).
-o or opacity | Initial opacity value (e.g., o:0.5 or opacity:0.5).
-s or scale | Initial scale value (e.g., s:0.8).
-r or rotate | Rotation value in degrees (e.g., r:360).
-style_start-backgroundPosition | Can be used for background position start and end.
-axis | Rotation axis (X, Y, Z). Defaults to Z.
-duration | Animation duration in seconds (e.g., duration:1.5s).
-delay | Delay before the animation starts, in seconds (e.g., delay:0.5s).
-splittext | Splits text into individual characters for animation (e.g., splittext:true or splittext:false).
-stagger | Delay between animations of each character in splittext mode (e.g., stagger:0.2).
-trigger | Element to trigger the animation. Specify body or an element selector (e.g., trigger:.myElement).
-start | ScrollTrigger start position (e.g., start:top 80%).
-end | ScrollTrigger end position (e.g., end:bottom 20%).
-scrub | Scroll scrub behavior. Use true for smooth scrubbing or a duration value (e.g., scrub:true or scrub:1).
-pin | Pin the element during the scroll. Use true to enable or specify a selector (e.g., pin:true or pin:#myElement).
-markers | Show ScrollTrigger markers for debugging (e.g., markers:true).
-toggleClass | CSS class to toggle during the animation (e.g., toggleClass:active).
-pinSpacing | Defines pin spacing behavior. Options are margin, padding, or false (e.g., pinSpacing:false).
-invalidateOnRefresh | Rebuilds the animation on refresh or resize. Automatically applied when scroll is enabled.
-immediateRender | If true, animation starts rendering immediately when defined. Automatically applied when scroll is enabled.
-startTime | Defines the start time for timeline animations when using multiple animations in a timeline.
+Property | Description | Example Value
+-- | -- | --
+style_start-* | Initial CSS styles applied before the animation starts. Replace * with the CSS property name. All JavaScript style CSS objects work (e.g., fontSize, borderWidth, backgroundColor). You can set these dynamically. If omitted, the element’s initial DOM state will be used as style_start. | style_start-fontSize:20px
+style_end-* | Final CSS styles applied after the animation ends. Replace * with the CSS property name. Works with any valid JavaScript CSS style property. | style_end-color:blue
+scroll:false | Disables scroll-based triggers, making the animation play only on manual or programmatic triggers. | scroll:false
+splittext | Splits the element’s text into characters wrapped in spans, enabling animations per character. | splittext:true
+start | Defines the start point of the scroll-triggered animation in ScrollTrigger format. | start:'top 60%'
+end | Defines the end point of the scroll-triggered animation in ScrollTrigger format. | end:'bottom 40%'
+x | Defines the horizontal translation distance in pixels. Positive values move right, negative move left. | x:100
+y | Defines the vertical translation distance in pixels. Positive values move down, negative move up. | y:-50
+o, opacity | Specifies the opacity of the element. Values range from 0 (transparent) to 1 (fully visible). | o:0.5 or opacity:0.8
+s, scale | Sets the scale of the element. Values below 1 shrink the element, and values above 1 enlarge it. | s:1.5 or scale:0.8
+r, rotate | Defines the rotation of the element in degrees. Positive values rotate clockwise, negative counterclockwise. | r:90 or rotate:-45
+duration | Duration of the animation in seconds. | duration:2s
+delay | Delay before the animation starts, in seconds. | delay:0.5s
+stagger | Time delay between the animations of child elements when splittext is used. | stagger:0.2
+scroll | Enables or disables scroll-triggered animation. Use true to enable scroll-based triggers. | scroll:true
+trigger | Specifies whether the animation is manually triggered (e.g., via a button or link). | trigger:true
+scrub | Determines whether the animation is scrubbed (linked to the scroll progress). Can be true, false, or a number indicating scrub delay. | scrub:true or scrub:1
+pin | Specifies whether the element is pinned during the animation. | pin:true
+markers | Enables or disables debugging markers for ScrollTrigger. | markers:true
+toggleClass | A CSS class to toggle when the animation starts or ends. | toggleClass:'active'
+pinSpacing | Controls spacing behavior when an element is pinned. | pinSpacing:'margin'
+
+ 
 
 
 
@@ -206,3 +204,73 @@ Creates a complete timeline animation that moves, fades, scales, and rotates the
 
 ---
 
+Here's the updated table and explanation with the additional information about `style_start` and `style_end`. This highlights the flexibility and optional nature of `style_start`, as well as the wide compatibility with CSS and JavaScript style properties.
+
+---
+
+### **Main `data-animate` Properties**
+
+| **Property**          | **Description**                                                                                          | **Example Value**        |
+|-----------------------|----------------------------------------------------------------------------------------------------------|--------------------------|
+| `style_start-*`       | Initial CSS styles applied before the animation starts. Replace `*` with the CSS property name. All JavaScript style CSS objects work (e.g., `fontSize`, `borderWidth`, `backgroundColor`). You can set these dynamically. If omitted, the element’s initial DOM state will be used as `style_start`. | `style_start-fontSize:20px`  |
+| `style_end-*`         | Final CSS styles applied after the animation ends. Replace `*` with the CSS property name. Works with any valid JavaScript CSS style property. | `style_end-color:blue`   |
+| `scroll:false`        | Disables scroll-based triggers, making the animation play only on manual or programmatic triggers.       | `scroll:false`           |
+| `splittext`           | Splits the element’s text into characters wrapped in spans, enabling animations per character.            | `splittext:true`         |
+| `start`              | Defines the start point of the scroll-triggered animation in ScrollTrigger format.                       | `start:'top 60%'`       |
+| `end`                | Defines the end point of the scroll-triggered animation in ScrollTrigger format.                         | `end:'bottom 40%'`      |
+| `x`                  | Defines the horizontal translation distance in pixels. Positive values move right, negative move left.   | `x:100`                 |
+| `y`                  | Defines the vertical translation distance in pixels. Positive values move down, negative move up.        | `y:-50`                 |
+| `o`, `opacity`       | Specifies the opacity of the element. Values range from `0` (transparent) to `1` (fully visible).         | `o:0.5` or `opacity:0.8` |
+| `s`, `scale`         | Sets the scale of the element. Values below `1` shrink the element, and values above `1` enlarge it.      | `s:1.5` or `scale:0.8`  |
+| `r`, `rotate`        | Defines the rotation of the element in degrees. Positive values rotate clockwise, negative counterclockwise. | `r:90` or `rotate:-45`  |
+| `duration`           | Duration of the animation in seconds.                                                                    | `duration:2s`           |
+| `delay`              | Delay before the animation starts, in seconds.                                                           | `delay:0.5s`            |
+| `stagger`            | Time delay between the animations of child elements when `splittext` is used.                            | `stagger:0.2`           |
+| `scroll`             | Enables or disables scroll-triggered animation. Use `true` to enable scroll-based triggers.              | `scroll:true`           |
+| `trigger`            | Specifies whether the animation is manually triggered (e.g., via a button or link).                     | `trigger:true`          |
+| `scrub`              | Determines whether the animation is scrubbed (linked to the scroll progress). Can be `true`, `false`, or a number indicating scrub delay. | `scrub:true` or `scrub:1` |
+| `pin`                | Specifies whether the element is pinned during the animation.                                            | `pin:true`              |
+| `markers`            | Enables or disables debugging markers for ScrollTrigger.                                                 | `markers:true`          |
+| `toggleClass`        | A CSS class to toggle when the animation starts or ends.                                                 | `toggleClass:'active'`  |
+| `pinSpacing`         | Controls spacing behavior when an element is pinned.                                                     | `pinSpacing:'margin'`   |
+
+---
+
+### **Key Notes About `style_start` and `style_end`**
+
+1. **JavaScript Style Compatibility**:
+   - Both `style_start` and `style_end` work seamlessly with any valid JavaScript CSS style object.
+   - Examples include `fontSize`, `borderWidth`, `borderColor`, `backgroundColor`, and many more.
+   - Check this [[CSS Reference](https://www.w3schools.com/cssref/index.php)](https://www.w3schools.com/cssref/index.php) and [[CodePen Example](https://codepen.io/sinanisler/pen/XJrzqoY)](https://codepen.io/sinanisler/pen/XJrzqoY) for a complete list of supported styles.
+
+2. **Optional `style_start`**:
+   - If `style_start` is not provided, the element’s current state in the DOM will automatically be used as the starting style.
+   - This simplifies animations where you only need to define the final state (`style_end`).
+   - **Personal Recommendation**: Many developers set all initial styles in the DOM (e.g., using CSS frameworks like Bricks) and only define the `style_end`. This approach is minimalistic and efficient.
+
+---
+
+### **Separate Table for `data-trigger`**
+
+| **Property**          | **Description**                                                                                          | **Example Value**        |
+|-----------------------|----------------------------------------------------------------------------------------------------------|--------------------------|
+| `data-trigger`        | Specifies the CSS selector of the target element whose animation will be triggered on the trigger element's click event. | `data-trigger: '#myDiv'` |
+| **Trigger Element Behavior** | When a `data-trigger` is defined, the trigger element listens for a `click` event. When clicked, it looks up the target element defined in the `data-trigger` value. If the target element has a GSAP animation instance, the animation will be played from the start (`play(0)`). |                      |
+| **Target Element**    | The target element must have an animation instance created by the `data-animate` attribute for the trigger to work. |                      |
+
+---
+
+### Example Workflow
+
+#### **1. Using Only `style_end`**
+```html
+<div data-animate="style_end-opacity:1, duration:2">Fade In</div>
+```
+- The initial opacity will be taken from the DOM, and only the end state is defined.
+
+#### **2. With `data-trigger`**
+```html
+<button data-trigger="#animatedDiv">Start Animation</button>
+<div id="animatedDiv" data-animate="style_end-x:200, duration:2"></div>
+```
+- Clicking the button will trigger the animation for `#animatedDiv`.
