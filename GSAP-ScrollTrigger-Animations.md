@@ -26,7 +26,7 @@
 | `duration`            | Duration of the animation in seconds.                                                                    | `duration:2s`            |
 | `delay`               | Delay before the animation starts, in seconds.                                                           | `delay:0.5s`             |
 | `stagger`             | Time delay between the animations of child elements when `splittext` is used.                            | `stagger:0.2`            |
-| `scroll`              | Enables or disables scroll-triggered animation. Use `true` to enable scroll-based triggers.              | `scroll:true`            |
+| `scroll`              | Enables or disables scroll-triggered animation. true in default. Use `false` to disable scroll-based triggers.              | `scroll:false`            |
 | `trigger`             | Specifies whether the animation is manually triggered (e.g., via a button or link).                     | `trigger:true`           |
 | `scrub`               | Determines whether the animation is scrubbed (linked to the scroll progress). Can be `true`, `false`, or a number indicating scrub delay. | `scrub:true` or `scrub:1` |
 | `pin`                 | Specifies whether the element is pinned during the animation.                                            | `pin:true`               |
