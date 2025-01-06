@@ -1,6 +1,7 @@
 ### Animation Descriptions and Corresponding `data-animate` Values
 
 
+[Check the video playlist for tutorials.](https://www.youtube.com/watch?v=PssxfHxDdmY&list=PLEEetjPxkno-c1se45EUmt4jfIUE3yQ-f)
 
 
 
