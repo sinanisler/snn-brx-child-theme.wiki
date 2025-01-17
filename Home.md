@@ -13,7 +13,7 @@
 If you discover a issue or bug create a [Issue](https://github.com/sinanisler/snn-brx-child-theme/issues) on github. 👍
 
 
-![image](https://github.com/user-attachments/assets/f8bb7ee8-659e-4ca8-9ac3-672a418f446e)
+![image](https://github.com/user-attachments/assets/95cf451e-4193-4ed9-b029-1dcc90135730)
 
 
 
