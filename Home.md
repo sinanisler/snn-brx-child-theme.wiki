@@ -14,7 +14,7 @@ If you discover a issue or bug create a [Issue](https://github.com/sinanisler/sn
 
 This wiki deprecated...
 
-NEW FEATURE LANDING PAGE ON THE WAY.
+NEW FEATUREs LIST LANDING PAGE ON THE WAY.
 
 
 
